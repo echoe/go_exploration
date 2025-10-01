@@ -1,0 +1,3 @@
+module module/main.go
+
+go 1.25.1
